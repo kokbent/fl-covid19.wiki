@@ -17,6 +17,3 @@ The 'Gravity Model' is extensively used in generating links, between people and 
 * Households to Health Facilities: `weight` is number of licensed beds. Choose one from three nearest. No capacity concept.
 * Households to households network: `weight` is pre-determined number of edges associated with a household (`rpois(hh_size)`). Capacity concept introduced. Choose `capacity` number of households from at least 1000 nearest or maximum possible when available choices less than 1000.
 * Extracurricular activities: `weight` is pre-determined number of visitors (see extracurricular). No capacity concept. Choose 6 from nearest 1000. Discard any clashes with the person's workplace/nursing home, or discard the last in 6 chosen.
-
-## Extracurricular
-(TO BE WRITTEN)
